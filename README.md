@@ -1,1 +1,1 @@
-# Comfy_SD_Embed
+Comfy_SD_Embed
